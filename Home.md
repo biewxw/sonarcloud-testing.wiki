@@ -9,7 +9,7 @@ O Sonar lê as métricas do código da aplicação, enviadas para o serviço, or
 ###  **Como utilizar?**
 1. O primeiro passo é habilitar o plugin do SonarClound no serviço do Bitbucket;
 2. Após habilitar, um tela de configurações, do SonarClound, será apresentada, solicitando que continue a configuração de integração dos serviços;
-3. Com o plugin habilitado e configurado já será possível importar u projeto do BitBucket para o Sonar. Para importar: Botão + (mais) > Analyze new project > Setup manually > Preencha as informações > Botão Set Up;
+3. Com o plugin habilitado e configurado já será possível importar u projeto do BitBucket para o Sonar. Para importar: Botão **+ (mais)** > Analyze new project > Setup manually > Preencha as informações > Botão Set Up;
 4. Com o BitBucket e o Sonar configurados é só acessar a página de seu repositório e configurar o projeto no Sonar.
 
 ###  **Métricas**

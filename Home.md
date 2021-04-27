@@ -31,6 +31,28 @@ Outra funcionalidade importante, dentro dessa integração, é a análise autom�
 
 ###  **Demonstração do Projeto**
 
+1. Informações iniciais do projeto escolhido:
+a. Autor: @leerob - Professor de frontend
+b. Aplicação: Plataforma de feedbacks do site. Possibilita que você visualiza os comentários a partir do seu dashboard
+
+2.Tela de integração do projeto com o Sonar. A partir desta tela é possível acessar todos os projetos integrados e a relação de algumas métricas relacionadas por ele:
+
+3. Acessando o repositório criado para implementar a integração desse projeto:
+
+4. Quality Gate: as métricas são apresentadas a partir de cada atualização:
+
+5. No canto superior direito é possível selecionar tags específicas:
+
+6. Métricas
+a. Reliability: Confiança;
+b. Security: Segurança;
+c. Maintainability: Capacidade de Manutenção;
+d. Duplications: Duplicações.
+
+7. Reliability - Acessando os bugs: 
+a. Retorna algumas análises do código, considerando pontos de possíveis bugs;
+b. É possível acessar as informações específicas de cada (Onde? O que? Por que?)
+
 
 **Alunos:** Daniela Marioti, Gabriel de Oliveira e Willian Zanol
 

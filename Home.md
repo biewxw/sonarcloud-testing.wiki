@@ -34,6 +34,7 @@ Outra funcionalidade importante, dentro dessa integração, é a análise autom�
 1. Informações iniciais do projeto escolhido:
 
 a. Autor: @leerob - Professor de frontend
+
 b. Aplicação: Plataforma de feedbacks do site. Possibilita que você visualiza os comentários a partir do seu dashboard
 
 2. Tela de integração do projeto com o Sonar. A partir desta tela é possível acessar todos os projetos integrados e a relação de algumas métricas relacionadas por ele:
